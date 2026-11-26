@@ -36,4 +36,4 @@ To turn the helper off, press `Ctrl+Alt+M` or use the tray menu item "Click-to-a
 
 ## License
 
-No license yet. Add one before accepting contributions.
+MIT. See [LICENSE](LICENSE).
